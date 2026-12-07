@@ -15,6 +15,9 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@tsparticles/engine": "^4.6.0",
+    "@tsparticles/slim": "^4.6.0",
+    "gsap": "^3.15.1",
     "reveal.js": "^6.0.2"
   },
   "devDependencies": {

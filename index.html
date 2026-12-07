@@ -8,14 +8,62 @@
     <title>Defensa de titulación | Douglas Gutierrez Cuñaca</title>
   </head>
   <body>
+    <svg id="circuit-background" aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="circuit-glow" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="4" result="blur" />
+          <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+      </defs>
+      <g class="circuit-rails">
+        <path d="M-24 235H118V314H238V405H362V488H500" />
+        <path d="M-28 756H142V684H276V598H418V540H574V472H690" />
+        <path d="M84 1100V946H224V862H372V786H510V716H640" />
+        <path d="M1944 144H1792V220H1665V304H1538V378H1436" />
+        <path d="M1952 584H1830V512H1726V438H1604V374H1480" />
+        <path d="M1848 -26V112H1740V188H1620V264H1510" />
+        <path d="M1490 1100V968H1634V888H1752V782H1874V708H1940" />
+        <path d="M1928 928H1800V858H1680V794H1570" />
+      </g>
+      <g class="circuit-pulses" filter="url(#circuit-glow)">
+        <path class="circuit-pulse pulse-a" pathLength="1000" d="M-24 235H118V314H238V405H362V488H500" />
+        <path class="circuit-pulse pulse-b" pathLength="1000" d="M-28 756H142V684H276V598H418V540H574V472H690" />
+        <path class="circuit-pulse pulse-c" pathLength="1000" d="M1944 144H1792V220H1665V304H1538V378H1436" />
+        <path class="circuit-pulse pulse-d" pathLength="1000" d="M1952 584H1830V512H1726V438H1604V374H1480" />
+        <path class="circuit-pulse pulse-e" pathLength="1000" d="M1490 1100V968H1634V888H1752V782H1874V708H1940" />
+      </g>
+      <g class="circuit-components">
+        <rect x="196" y="292" width="58" height="34" rx="5" />
+        <path d="M208 284v8m14-8v8m14-8v8m14-8v8m-42 34v8m14-8v8m14-8v8m14-8v8" />
+        <rect x="1648" y="278" width="64" height="38" rx="5" />
+        <path d="M1660 270v8m14-8v8m14-8v8m14-8v8m-42 38v8m14-8v8m14-8v8m14-8v8" />
+        <rect x="286" y="824" width="54" height="32" rx="5" />
+        <path d="M298 816v8m14-8v8m14-8v8m-28 32v8m14-8v8m14-8v8" />
+      </g>
+      <g class="circuit-junctions">
+        <circle cx="118" cy="235" r="7" /><circle cx="238" cy="314" r="5" />
+        <circle cx="362" cy="405" r="6" /><circle cx="142" cy="756" r="7" />
+        <circle cx="276" cy="684" r="5" /><circle cx="418" cy="598" r="6" />
+        <circle cx="1792" cy="144" r="7" /><circle cx="1665" cy="220" r="5" />
+        <circle cx="1538" cy="304" r="6" /><circle cx="1830" cy="584" r="7" />
+        <circle cx="1726" cy="512" r="5" /><circle cx="1604" cy="438" r="6" />
+        <circle cx="1634" cy="968" r="7" /><circle cx="1752" cy="888" r="5" />
+        <circle class="circuit-gold-node" cx="500" cy="488" r="4" />
+        <circle class="circuit-gold-node" cx="1436" cy="378" r="4" />
+        <circle class="circuit-gold-node" cx="1570" cy="794" r="4" />
+      </g>
+    </svg>
+    <div id="tsparticles" aria-hidden="true"></div>
     <div class="reveal">
       <div class="slides">
         <section class="cover" data-transition="fade">
           <div class="cover-grid"></div>
+          <div class="cover-logos" aria-label="Logotipos institucionales">
+            <img class="cover-logo-unsxx" src="/imagenes/unsxx2.png" alt="Universidad Nacional Siglo XX">
+            <img class="cover-logo-infor" src="/imagenes/infor.png" alt="Carrera de Ingeniería Informática">
+          </div>
           <div class="cover-copy">
-            <p class="eyebrow"><span class="status-dot"></span> DEFENSA DE TITULACIÓN · INGENIERÍA INFORMÁTICA</p>
-            <h1>Sistema de información web para la <em>consulta y orientación</em> sobre modalidades y trámites de titulación</h1>
-            <p class="institution">Carrera de Ingeniería Informática · Universidad Nacional “Siglo XX”</p>
+            <h1>SISTEMA DE INFORMACIÓN WEB PARA LA CONSULTA Y ORIENTACIÓN SOBRE MODALIDADES Y TRÁMITES DE TITULACIÓN DE LA CARRERA DE INGENIERÍA INFORMÁTICA DE LA UNIVERSIDAD NACIONAL “SIGLO XX”</h1>
             <div class="cover-rule"></div>
             <div class="people">
               <p><span>POSTULANTE</span>Univ. Douglas Gutierrez Cuñaca</p>
@@ -23,20 +71,14 @@
             </div>
             <p class="location">LLALLAGUA — BOLIVIA <b>·</b> 2026</p>
           </div>
-          <div class="cover-visual" aria-hidden="true">
-            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-            <div class="node node-core"><span>INFO</span><b>WEB</b></div>
-            <div class="node node-one"><span>01</span>MODALIDADES</div>
-            <div class="node node-two"><span>02</span>REQUISITOS</div>
-            <div class="node node-three"><span>03</span>CRONOGRAMAS</div>
-            <div class="connector connector-a"></div><div class="connector connector-b"></div><div class="connector connector-c"></div>
-          </div>
+          <figure class="cover-art">
+            <img src="/imagenes/imagendelinea.png" alt="Línea de tiempo del proceso de titulación">
+          </figure>
           <div class="cover-index">PROYECTO DE TITULACIÓN <span>01 / 13</span></div>
         </section>
 
         <section>
-          <div class="section-head"><p class="eyebrow">01 · INTRODUCCIÓN</p><span class="section-mark">CONTEXTO</span></div>
-          <h2>La información existe.<br><em>Encontrarla, no siempre.</em></h2>
+          <h2>INTRODUCCIÓN</h2>
           <p class="lead">Las tecnologías web permiten centralizar y facilitar el acceso a la información académica.</p>
           <div class="context-flow">
             <article class="flow-card muted-card"><span class="card-kicker">SITUACIÓN ACTUAL</span><h3>Fuentes dispersas</h3><p>Documentos y medios de comunicación distintos.</p><div class="source-lines"><i></i><i></i><i></i></div></article>
@@ -49,8 +91,7 @@
         </section>
 
         <section>
-          <div class="section-head"><p class="eyebrow">02 · IDENTIFICACIÓN DEL PROBLEMA</p><span class="section-mark">PROBLEMA</span></div>
-          <h2>Un proceso, <em>varias barreras</em> de consulta</h2>
+          <h2>PLANTEAMIENTO DEL PROBLEMA</h2>
           <div class="problem-grid">
             <article class="problem-card"><div class="card-symbol symbol-blue">01</div><h3>Información dispersa</h3><p>Requisitos, procedimientos y documentos están en diferentes fuentes.</p><div class="scatter"><i></i><i></i><i></i><i></i><i></i></div></article>
             <article class="problem-card"><div class="card-symbol symbol-gold">02</div><h3>Cronogramas desorganizados</h3><p>Las etapas, actividades y fechas no están centralizadas.</p><div class="timeline-mini"><i></i><i></i><i></i><i></i></div></article>
@@ -60,143 +101,338 @@
         </section>
 
         <section>
-          <div class="section-head"><p class="eyebrow">03 · OBJETIVO GENERAL</p><span class="section-mark">PROPÓSITO</span></div>
+          <h2>OBJETIVO GENERAL</h2>
           <div class="objective-layout">
             <div class="objective-index">OG<span>01</span></div>
-            <div><h2>Desarrollar e implantar un sistema de información web que <em>centralice</em> la información oficial sobre modalidades y trámites de titulación de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”.</h2>
-              <p class="lead">Presentarla de forma clara, actualizada y accesible para facilitar la consulta y orientación de los estudiantes.</p>
-              <div class="objective-outcome"><span class="outcome-icon">✓</span><p><b>Además:</b> verificar su funcionalidad y usabilidad.</p></div>
-            </div>
+            <p class="objective-verbatim">Desarrollar e implantar un sistema de información web que centralice y presente de forma clara, actualizada y accesible la información oficial sobre modalidades y trámites de titulación de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”, facilitando la consulta y orientación de los estudiantes, y verificando su funcionalidad y usabilidad.</p>
           </div>
-          <div class="objective-footer"><span>OBJETIVO GENERAL · TRANSCRIPCIÓN SINTETIZADA</span><span>UNIVERSIDAD NACIONAL “SIGLO XX”</span></div>
         </section>
 
         <section>
-          <div class="section-head"><p class="eyebrow">04 · OBJETIVOS ESPECÍFICOS</p><span class="section-mark">RUTA DE TRABAJO</span></div>
           <h2>De comprender la necesidad a <em>verificar la solución</em></h2>
           <div class="roadmap">
-            <div class="road-step"><span>01</span><div><b>Diagnosticar</b><p>Necesidades, fuentes institucionales y dificultades de acceso.</p></div></div>
-            <div class="road-step"><span>02</span><div><b>Especificar</b><p>Requisitos funcionales, no funcionales y criterios de aceptación.</p></div></div>
-            <div class="road-step"><span>03</span><div><b>Diseñar</b><p>Arquitectura, modelo de datos, interfaces, navegación y seguridad.</p></div></div>
-            <div class="road-step"><span>04</span><div><b>Desarrollar</b><p>Consulta de contenidos y funciones administrativas de actualización.</p></div></div>
-            <div class="road-step"><span>05</span><div><b>Verificar</b><p>Funcionalidad, compatibilidad, rendimiento, seguridad y usabilidad.</p></div></div>
-            <div class="road-step"><span>06</span><div><b>Implementar</b><p>Con información institucional autorizada para estudiantes y administrador.</p></div></div>
+            <div class="road-step"><span>01</span><div><p>Diagnosticar las necesidades de información de los estudiantes y responsables del proceso de titulación, identificando las fuentes institucionales, las dificultades de acceso a la información y los criterios para su actualización.</p></div></div>
+            <div class="road-step"><span>02</span><div><p>Especificar los requisitos funcionales y no funcionales del sistema, considerando las necesidades de los usuarios, las reglas de funcionamiento y los criterios de aceptación.</p></div></div>
+            <div class="road-step"><span>03</span><div><p>Diseñar la arquitectura del sistema, el modelo de datos, las interfaces de usuario y los mecanismos de navegación y seguridad, de acuerdo con los requisitos establecidos.</p></div></div>
+            <div class="road-step"><span>04</span><div><p>Desarrollar los módulos del sistema de información web para la consulta de modalidades, objetivos, requisitos, documentos, cronogramas, fases, actividades y líneas de tiempo, así como las funciones administrativas para gestionar y actualizar estos contenidos.</p></div></div>
+            <div class="road-step"><span>05</span><div><p>Verificar el funcionamiento del sistema mediante pruebas de funcionalidad, compatibilidad, rendimiento, seguridad y usabilidad, con el propósito de comprobar el cumplimiento de los requisitos establecidos.</p></div></div>
+            <div class="road-step"><span>06</span><div><p>Implementar el sistema de información web con información institucional autorizada, facilitando su utilización por parte de los estudiantes y la actualización de contenidos por parte del administrador.</p></div></div>
           </div>
-          <p class="source-note">Objetivos específicos · síntesis fiel del documento fuente</p>
+          <p class="source-note">Objetivos específicos · transcripción literal del documento fuente</p>
         </section>
 
+
+        <section class="scope-slide">
+          <h2>Alcances del sistema <em>01 / 02</em></h2>
+          <div class="scope-list">
+            <article><span>01</span><p>Consultar los trámites y etapas del proceso de titulación, desde la presentación del tema hasta la defensa final, contemplando requisitos, documentación exigida, procedimientos y actividades establecidas en cada etapa.</p></article>
+            <article><span>02</span><p>Acceder a la información sobre las etapas, así como los plazos establecidos para cada una de ellas según el cronograma académico.</p></article>
+            <article><span>03</span><p>Incorporar un componente visual basado en colores para representar las etapas, los plazos y las actividades del proceso de titulación con fines informativos y orientativos</p></article>
+            <article><span>04</span><p>Utilizar técnicas visuales para representar el proceso de titulación.</p></article>
+            <article><span>05</span><p>Contemplar como usuarios principales los estudiantes de 5o año y postulantes a titulación de la Carrera de Ingeniería Informática, quienes podrán consultar información y orientarse sobre las etapas, los requisitos y los plazos de su modalidad de titulación”.</p></article>
+            <article><span>06</span><p>Consultar información actualizada sobre las modalidades de titulación.</p></article>
+            <article><span>07</span><p>Visualizar reglamentos, requisitos, procedimientos y documentación necesaria para el proceso de titulación.</p></article>
+          </div>
+        </section>
+
+        <section class="scope-slide scope-slide-final">
+          <h2>Alcances del sistema <em>02 / 02</em></h2>
+          <div class="scope-list">
+            <article><span>08</span><p>Acceder y consultar los cronogramas establecidos por la coordinación académica, incluyendo los relacionados con las diferentes etapas y procedimientos del proceso de titulación.</p></article>
+            <article><span>09</span><p>Contemplar el acceso diferenciado mediante roles de usuario: estudiante (postulante) y administrador del sistema.</p></article>
+            <article><span>10</span><p>Permitir que los estudiantes ingresen su nombre, curso y modalidad de titulación para acceder directamente al sistema y visualizar la información correspondiente a la modalidad seleccionada, sin necesidad de registrarse ni utilizar credenciales de acceso.</p></article>
+            <article><span>11</span><p>Mostrar información según la modalidad de titulación seleccionada por el estudiante.</p></article>
+            <article><span>12</span><p>Administrar y actualizar contenidos informativos y cronogramas por parte del administrador del sistema.</p></article>
+            <article><span>13</span><p>Ofrecer una interfaz web adaptable a computadoras y dispositivos móviles, con posibilidad de instalación como aplicación web progresiva (PWA) en navegadores compatibles, manteniendo una única base de datos y lógica de funcionamiento.</p></article>
+          </div>
+        </section>
         <section>
-          <div class="section-head"><p class="eyebrow">05 · JUSTIFICACIÓN</p><span class="section-mark">APORTE</span></div>
-          <h2>Cuatro razones para <em>resolverlo en la web</em></h2>
+          <h2>Justificación</h2>
           <div class="justification-grid">
-            <article class="reason-card reason-blue"><span class="reason-index">01 / TÉCNICA</span><h3>Organizar y conectar</h3><p>Centralización de la información y aplicación web adaptable y progresiva.</p><div class="tech-tags"><i>React</i><i>Node.js</i><i>Express</i><i>MariaDB</i><i>JWT</i></div></article>
-            <article class="reason-card reason-gold"><span class="reason-index">02 / SOCIAL</span><h3>Orientar al estudiante</h3><p>Acceso a requisitos, procedimientos, etapas, actividades y cronogramas.</p><div class="reason-glyph">↗</div></article>
-            <article class="reason-card reason-gold"><span class="reason-index">03 / ECONÓMICA</span><h3>Aprovechar lo disponible</h3><p>Tecnologías de libre acceso, dispositivos existentes y sin aplicación móvil nativa.</p><div class="reason-glyph">⌘</div></article>
-            <article class="reason-card reason-blue"><span class="reason-index">04 / ACADÉMICA</span><h3>Aplicar lo aprendido</h3><p>Integrar desarrollo web, bases de datos e ingeniería de software en el contexto académico.</p><div class="reason-glyph">∑</div></article>
-          </div>
-        </section>
-
-        <section>
-          <div class="section-head"><p class="eyebrow">06 · ALCANCES</p><span class="section-mark">COBERTURA</span></div>
-          <h2>Del tema a la defensa: <em>el proceso completo</em></h2>
-          <p class="lead">Consulta de trámites y etapas con requisitos, documentos, procedimientos, actividades y plazos.</p>
-          <div class="process-track">
-            <div class="track-line"></div>
-            <article><span class="track-dot">01</span><small>INICIO</small><b>Presentación<br>del tema</b></article>
-            <article><span class="track-dot">02</span><small>ETAPAS</small><b>Actividades<br>y requisitos</b></article>
-            <article><span class="track-dot">03</span><small>SEGUIMIENTO</small><b>Plazos y<br>cronograma</b></article>
-            <article><span class="track-dot track-gold">04</span><small>CIERRE</small><b>Defensa<br>final</b></article>
-          </div>
-          <div class="scope-ribbon"><span>ALCANCE INFORMATIVO</span><b>Modalidades</b><i></i><b>Reglamentos</b><i></i><b>Documentación</b><i></i><b>Fechas académicas</b></div>
-          <p class="source-note">El documento contempla plazos según el cronograma académico establecido.</p>
-        </section>
-
-        <section>
-          <div class="section-head"><p class="eyebrow">07 · USUARIOS Y RECORRIDO</p><span class="section-mark">EXPERIENCIA DE CONSULTA</span></div>
-          <h2>Dos roles, una información <em>organizada</em></h2>
-          <div class="journey">
-            <article class="role-panel student-panel"><span class="role-label">ROL 01 · ESTUDIANTE / POSTULANTE</span><h3>Consulta directa</h3>
-              <div class="journey-step"><b>1</b><p>Ingresa nombre, curso y modalidad.</p></div><div class="journey-step"><b>2</b><p>Accede sin registro ni credenciales.</p></div><div class="journey-step"><b>3</b><p>Visualiza información de la modalidad elegida.</p></div>
-              <div class="role-foot">5.º año y postulantes de Ingeniería Informática</div>
+            <article class="reason-card reason-blue justification-card">
+              <h3>1. Justificación técnica</h3>
+              <ul><li>Centralización y organización de la información.</li><li>Aplicación web adaptable y progresiva (PWA).</li><li>Uso de React, Node.js, Express, MariaDB y JWT.</li></ul>
             </article>
-            <div class="journey-bridge"><span>CONTENIDO</span><div>↔</div><small>ACTUALIZADO</small></div>
-            <article class="role-panel admin-panel"><span class="role-label">ROL 02 · ADMINISTRADOR</span><h3>Gestión informativa</h3>
-              <div class="admin-stack"><span>Modalidades</span><span>Requisitos y documentos</span><span>Cronogramas y actividades</span></div>
-              <p>Administra y actualiza los contenidos informativos del sistema.</p>
-              <div class="role-foot">Acceso diferenciado por rol</div>
+            <article class="reason-card reason-gold justification-card">
+              <h3>2. Justificación social</h3>
+              <ul><li>Facilita el acceso a requisitos y procedimientos.</li><li>Consulta de etapas, actividades y cronogramas.</li><li>Orientación académica desde diferentes dispositivos.</li></ul>
+            </article>
+            <article class="reason-card reason-gold justification-card">
+              <h3>3. Justificación económica</h3>
+              <ul><li>Uso de tecnologías de libre acceso.</li><li>No requiere instalar una aplicación móvil nativa.</li><li>Aprovechamiento de dispositivos existentes.</li></ul>
+            </article>
+            <article class="reason-card reason-blue justification-card">
+              <h3>4. Justificación académica</h3>
+              <ul><li>Aplicación de conocimientos adquiridos durante la formación profesional.</li><li>Integración de desarrollo web, bases de datos e ingeniería de software.</li><li>Desarrollo de una solución para el contexto académico.</li></ul>
             </article>
           </div>
         </section>
-
-        <section>
-          <div class="section-head"><p class="eyebrow">08 · ORGANIZACIÓN DEL CONTENIDO</p><span class="section-mark">SISTEMA DE INFORMACIÓN</span></div>
-          <h2>Una consulta que conecta <em>contenido y tiempo</em></h2>
-          <div class="content-map">
-            <div class="map-core"><span>CONSULTA<br>POR MODALIDAD</span></div>
-            <div class="map-link link-a"></div><div class="map-link link-b"></div><div class="map-link link-c"></div><div class="map-link link-d"></div>
-            <article class="map-card map-top"><span>01</span><b>Modalidades</b><small>Objetivos y requisitos</small></article>
-            <article class="map-card map-right"><span>02</span><b>Documentación</b><small>Reglamentos y procedimientos</small></article>
-            <article class="map-card map-bottom"><span>03</span><b>Proceso</b><small>Fases y actividades</small></article>
-            <article class="map-card map-left"><span>04</span><b>Cronogramas</b><small>Plazos y líneas de tiempo</small></article>
-          </div>
-          <div class="visual-note"><span>◇</span> Componente visual basado en colores para representar etapas, plazos y actividades.</div>
+        <section class="institution-opener" aria-label="Marco institucional">
+          <h2>Marco institucional</h2>
         </section>
 
-        <section>
-          <div class="section-head"><p class="eyebrow">09 · BASE TECNOLÓGICA</p><span class="section-mark">JUSTIFICACIÓN TÉCNICA</span></div>
-          <h2>Tecnologías contempladas <em>en el proyecto</em></h2>
-          <p class="lead">El documento identifica estas tecnologías y propone una aplicación adaptable con posibilidad de instalación como PWA.</p>
-          <div class="technology-grid">
-            <article class="technology-card"><span>INTERFAZ WEB</span><b>React</b><div class="tech-orbit">R</div></article>
-            <article class="technology-card"><span>SERVIDOR</span><b>Node.js<br><em>+ Express</em></b><div class="tech-orbit tech-orbit-blue">N</div></article>
-            <article class="technology-card"><span>DATOS</span><b>MariaDB</b><div class="tech-orbit tech-orbit-gold">DB</div></article>
-            <article class="technology-card"><span>SEGURIDAD</span><b>JWT</b><div class="tech-orbit">✓</div></article>
-          </div>
-          <div class="pwa-band"><div class="device-icon"><span></span></div><p><b>Web adaptable y progresiva</b><br>Computadoras y dispositivos móviles · PWA en navegadores compatibles · una base de datos y lógica de funcionamiento</p><span class="pwa-tag">PWA</span></div>
-          <p class="source-note">Tecnologías mencionadas en la justificación técnica; no se infieren versiones ni resultados de implementación.</p>
-        </section>
-
-        <section>
-          <div class="section-head"><p class="eyebrow">10 · VERIFICACIÓN</p><span class="section-mark">CRITERIOS PREVISTOS</span></div>
-          <h2>Verificar que funcione y <em>se pueda usar</em></h2>
-          <p class="lead">El objetivo general y los objetivos específicos plantean comprobar el cumplimiento de requisitos.</p>
-          <div class="verification-layout">
-            <div class="verification-wheel"><div class="wheel-center">SISTEMA<br>WEB</div><span class="wheel-orbit"></span><i class="wheel-node node-north">F</i><i class="wheel-node node-east">C</i><i class="wheel-node node-south">R</i><i class="wheel-node node-west">U</i></div>
-            <div class="verification-list">
-              <article><b>01</b><div><h3>Funcionalidad</h3><p>Cumplimiento de requisitos del sistema.</p></div></article>
-              <article><b>02</b><div><h3>Compatibilidad y rendimiento</h3><p>Criterios incluidos en la verificación propuesta.</p></div></article>
-              <article><b>03</b><div><h3>Seguridad</h3><p>Considerada en los mecanismos del sistema.</p></div></article>
-              <article><b>04</b><div><h3>Usabilidad</h3><p>Comprobar la facilidad de consulta y orientación.</p></div></article>
+        <section class="institution-detail">
+          <h2>UNIVERSIDAD NACIONAL “SIGLO XX”</h2>
+          <div class="institution-layout">
+            <figure class="institution-image">
+              <a href="https://images.openai.com/static-rsc-4/HAQQMyFIN-ToUV5F6I2IA9olPthpYiM-SMkqSUta7oexDaL_ARGvKCuSKCDdxKhQSu7w5LhUd8e6_x3vy8fnPs1STkNHoK6sdXZ1bIKohMfRvWx31GB9M6grIAU7h0kBDahH8nT6VfxGhTzs3yQqqTGXcpS3Q5lQktXe44DiF8U?purpose=inline" target="_blank" rel="noreferrer">
+                <img src="https://images.openai.com/static-rsc-4/HAQQMyFIN-ToUV5F6I2IA9olPthpYiM-SMkqSUta7oexDaL_ARGvKCuSKCDdxKhQSu7w5LhUd8e6_x3vy8fnPs1STkNHoK6sdXZ1bIKohMfRvWx31GB9M6grIAU7h0kBDahH8nT6VfxGhTzs3yQqqTGXcpS3Q5lQktXe44DiF8U?purpose=inline" alt="UNIVERSIDAD NACIONAL &quot;SIGLO XX&quot;: GENERALIDADES DE LA UNS-XX">
+                <figcaption>UNIVERSIDAD NACIONAL "SIGLO XX": GENERALIDADES DE LA UNS-XX</figcaption>
+              </a>
+            </figure>
+            <div class="institution-groups">
+              <article class="institution-card">
+                <h3>Antecedentes</h3>
+                <ul><li>Creada en 1984.</li><li>Ubicada en Llallagua, Potosí.</li><li>Orientada a la formación profesional, investigación e interacción social.</li></ul>
+              </article>
+              <article class="institution-card">
+                <h3>CARRERA DE INGENIERÍA INFORMÁTICA</h3>
+                <ul><li>Inicio de actividades académicas: 4 de julio de 1998.</li><li>Sede: Campus María Barzola.</li><li>Formación en desarrollo de software, sistemas de información, bases de datos y redes.</li></ul>
+              </article>
+              <article class="institution-card institutional-mission">
+                <h3>Misión, visión y objetivo</h3>
+                <ul><li>Misión: formar profesionales capaces de resolver problemas tecnológicos.</li><li>Visión: ser un centro de formación líder en ingeniería informática.</li><li>Objetivo: formar profesionales capaces de implementar soluciones tecnológicas.</li></ul>
+              </article>
             </div>
           </div>
-          <div class="caution-note"><span>i</span> El documento fuente no presenta resultados de pruebas ejecutadas.</div>
         </section>
 
-        <section>
-          <div class="section-head"><p class="eyebrow">11 · CONTINUIDAD DEL DOCUMENTO</p><span class="section-mark">INFORMACIÓN FUENTE</span></div>
-          <h2>Secciones que requieren información <em>adicional</em></h2>
-          <p class="lead">El archivo INFORMACION_TITULACION.md no desarrolla estos apartados; no se agregan datos supuestos.</p>
-          <div class="pending-grid">
-            <article><span>01</span><b>Marco teórico</b><small>Conceptos y referencias</small></article>
-            <article><span>02</span><b>Metodología</b><small>Enfoque y etapas aplicadas</small></article>
-            <article><span>03</span><b>Desarrollo</b><small>Estado, módulos y evidencias</small></article>
-            <article><span>04</span><b>Resultados</b><small>Pruebas y hallazgos</small></article>
-            <article><span>05</span><b>Conclusiones</b><small>Derivadas del trabajo realizado</small></article>
-            <article><span>06</span><b>Recomendaciones</b><small>Propuestas posteriores</small></article>
+        <section class="modalities-slide">
+          <div class="modalities-grid">
+            <article class="modalities-card">
+              <h2>Modalidades de titulación</h2>
+              <ul><li>Tesis de grado</li><li>Proyecto de grado</li><li>Trabajo dirigido</li><li>Excelencia académica</li><li>Titulación vía diplomado</li></ul>
+            </article>
+            <article class="modalities-card responsible-card">
+              <h2>Responsables del proceso</h2>
+              <ul><li>Dirección de Carrera.</li><li>Consejo de Carrera.</li><li>Docente asesor.</li><li>Tribunal.</li><li>Estudiante o postulante.</li></ul>
+            </article>
           </div>
-          <div class="source-warning"><span>!</span><p>Estos puntos deben completarse con información oficial del proyecto antes de presentar la defensa final.</p></div>
+        </section>
+                <section class="institution-opener concept-divider" aria-label="Marco conceptual">
+          <h2>Marco conceptual</h2>
+        </section>
+<section class="concept-slide">
+          <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 1 / 4</p><span class="section-mark">FUNDAMENTOS</span></div>
+          <h2>FUNDAMENTOS DEL SISTEMA</h2>
+          <div class="concept-fundamentals-grid">
+            <article class="concept-card"><span class="concept-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="31" rx="3"/><path d="M6 16h36M12 12h1m5 0h1m5 0h1M15 23h18M15 29h12M15 34h15"/></svg></span><p><b>Sistema de información web:</b> recopila, organiza y proporciona información mediante un navegador.</p></article>
+            <article class="concept-card concept-gold"><span class="concept-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 12v12l9 6M12 36l5-5"/></svg></span><p><b>Consulta y orientación académica:</b> facilita el acceso a requisitos, procedimientos y actividades académicas.</p></article>
+            <article class="concept-card"><span class="concept-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M9 12h30v25H9zM9 19h30M16 25h16M16 30h12"/><circle cx="14" cy="15.5" r=".8"/></svg></span><p><b>Modalidades de titulación:</b> alternativas para concluir la formación profesional.</p></article>
+            <article class="concept-card concept-gold"><span class="concept-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 9h22a3 3 0 0 1 3 3v27H16a4 4 0 0 1-4-4V12a3 3 0 0 1 3-3zM17 18h15M17 24h15M17 30h10M12 35a4 4 0 0 1 4-4h22"/></svg></span><p><b>Trámites de titulación:</b> actividades y procedimientos para completar el proceso.</p></article>
+            <article class="concept-card"><span class="concept-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 24h32M12 18v12m12-18v24m12-18v12"/><circle cx="12" cy="24" r="3"/><circle cx="24" cy="24" r="3"/><circle cx="36" cy="24" r="3"/></svg></span><p><b>Línea de tiempo:</b> representación visual de etapas, actividades y fechas.</p></article>
+          </div>
         </section>
 
-        <section class="closing-slide" data-transition="fade">
-          <div class="closing-grid"></div><p class="eyebrow"><span class="status-dot"></span> UNIVERSIDAD NACIONAL “SIGLO XX”</p>
-          <h2>Información para avanzar<br>hacia la <em>titulación</em></h2>
-          <p class="closing-title">Sistema de información web para la consulta y orientación sobre modalidades y trámites de titulación</p>
-          <div class="closing-rule"></div><p class="closing-author">Univ. Douglas Gutierrez Cuñaca <span>·</span> Ingeniería Informática</p><p class="closing-place">LLALLAGUA — BOLIVIA · 2026</p>
-          <div class="closing-mark" aria-hidden="true"><i></i><i></i><i></i><b>∞</b></div>
+        <section class="concept-slide">
+          <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 2 / 4</p><span class="section-mark">METODOLOGÍA</span></div>
+          <h2>METODOLOGÍA SCRUM</h2>
+          <div class="scrum-layout">
+            <article class="scrum-info-card">
+              <div class="scrum-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M37 18a14 14 0 0 0-24-5L9 17m2-8v8h8M11 30a14 14 0 0 0 24 5l4-4m-2 8v-8h-8"/><path d="M18 24h12M24 18v12"/></svg></div>
+              <p>Desarrollo iterativo e incremental.</p>
+              <p><b>Roles:</b> Product Owner, Scrum Master y Developers.</p>
+            </article>
+            <article class="scrum-process-card">
+              <p class="process-heading">Proceso de trabajo:</p>
+              <div class="scrum-flow" aria-label="Planificación, Sprint, Revisión, Entrega">
+                <div><span>01</span><b>Planificación</b></div><i aria-hidden="true">→</i>
+                <div><span>02</span><b>Sprint</b></div><i aria-hidden="true">→</i>
+                <div><span>03</span><b>Revisión</b></div><i aria-hidden="true">→</i>
+                <div><span>04</span><b>Entrega</b></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="concept-slide">
+          <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 3 / 4</p><span class="section-mark">TECNOLOGÍAS</span></div>
+          <h2>TECNOLOGÍAS UTILIZADAS</h2>
+          <div class="technology-categories">
+            <article class="technology-category frontend-category"><h3>Frontend</h3><p>HTML, CSS, JavaScript, React, React Router, Vite y D3.js. Lucide React ,PDF.js</p></article>
+            <article class="technology-category backend-category"><h3>Backend</h3><p>Node.js, Express, JWT y Bcryptjs, ExcelJS,</p></article>
+            <article class="technology-category complementary-category"><h3>Complementarias</h3><p>MySQL, ,  y PWA.</p></article>
+          </div>
+          <div class="architecture-diagram">
+            <div class="architecture-node"><span>01</span><b>Frontend</b></div><i aria-hidden="true">→</i>
+            <div class="architecture-node"><span>02</span><b>Backend</b></div><i aria-hidden="true">→</i>
+            <div class="architecture-node"><span>03</span><b>Base de datos</b></div>
+          </div>
+        </section>
+
+        <section class="concept-slide">
+          <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 4 / 4</p><span class="section-mark">PRUEBAS</span></div>
+          <h2>PRUEBAS DE SOFTWARE</h2>
+          <div class="software-tests-grid">
+            <article class="software-test-card"><span class="test-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m12 24 8 8 17-18"/><circle cx="24" cy="24" r="18"/></svg></span><h3>Funcionalidad</h3><p>verifica el funcionamiento de las funciones.</p></article>
+            <article class="software-test-card test-gold"><span class="test-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M9 12h30v21H22l-9 7v-7H9zM16 20h16M16 26h10"/></svg></span><h3>Usabilidad y compatibilidad</h3><p>evalúa la facilidad de uso y adaptación.</p></article>
+            <article class="software-test-card"><span class="test-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M9 36h30M12 31l8-9 6 5 11-14M32 13h5v5"/></svg></span><h3>Rendimiento</h3><p>evalúa velocidad y estabilidad.</p></article>
+            <article class="software-test-card test-gold"><span class="test-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 7 38 13v10c0 9-6 15-14 19-8-4-14-10-14-19V13zM18 24l4 4 8-9"/></svg></span><h3>Seguridad</h3><p>evalúa protección y control de acceso.</p></article>
+          </div>
+        </section>
+        
+        <section class="development-opener" aria-label="Desarrollo de la propuesta">
+          <h2>DESARROLLO DE LA PROPUESTA</h2>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 01</p><span class="section-mark">REQUERIMIENTOS</span></div>
+          <h2>OBTENCIÓN DE REQUERIMIENTOS</h2>
+          <div class="requirements-grid">
+            <article class="requirement-card"><span class="development-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 11h32v23H22l-9 8v-8H8zM15 19h18M15 25h13"/></svg></span><h3>Entrevistas</h3><p>Entrevistas estructuradas y no estructuradas al Coordinador Académico y a la Secretaria de la Carrera de Ingeniería Informática.</p></article>
+            <article class="requirement-card requirement-gold"><span class="development-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="21" cy="21" r="12"/><path d="m30 30 10 10M16 21h10M21 16v10"/></svg></span><h3>Observación directa</h3><p>Observación directa de las actividades del proceso de titulación, tomando como referencia la experiencia del investigador como estudiante de quinto año.</p></article>
+            <article class="requirement-card"><span class="development-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 7h17l7 7v27H13zM30 7v8h8M19 23h12M19 29h12M19 35h8"/></svg></span><h3>Documentación</h3><p>Revisión del Cronograma de Taller de Graduación y del Reglamento de Modalidades de Titulación.</p></article>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 02</p><span class="section-mark">USUARIOS Y SCRUM</span></div>
+          <h2>USUARIOS Y ROLES SCRUM</h2>
+          <div class="users-scrum-grid">
+            <div class="development-users">
+              <article class="development-info-card"><span class="mini-label">USUARIO</span><h3>Estudiante (postulante)</h3><p>Consulta modalidades, requisitos, procedimientos, reglamentos, cronogramas, etapas, actividades y fechas importantes.</p></article>
+              <article class="development-info-card"><span class="mini-label">USUARIO</span><h3>Administrador</h3><p>Gestiona estudiantes y actualiza modalidades, requisitos, procedimientos, reglamentos, cronogramas, fases y actividades.</p></article>
+            </div>
+            <article class="scrum-roles-card"><span class="mini-label">ROLES SCRUM</span>
+              <div class="scrum-role-row"><b>Product Owner</b><span>Douglas Gutiérrez Cuñaca</span></div>
+              <div class="scrum-role-row"><b>Scrum Master</b><span>Douglas Gutiérrez Cuñaca</span></div>
+              <div class="scrum-role-row"><b>Desarrollador (Development Team)</b><span>Douglas Gutiérrez Cuñaca</span></div>
+              <p class="individual-note">El proyecto fue desarrollado individualmente y la misma persona asumió los tres roles.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 03</p><span class="section-mark">PRODUCT BACKLOG · 14 HU</span></div>
+          <h2>PRODUCT BACKLOG</h2>
+          <div class="backlog-groups">
+            <article class="backlog-group"><h3>Acceso y perfiles</h3><ul>
+              <li><b>HU-01</b> Ingreso de datos para la consulta.</li><li><b>HU-06</b> Inicio de sesión del administrador.</li><li><b>HU-13</b> Consulta de perfiles de estudiantes.</li><li><b>HU-14</b> Consulta y gestión del perfil del administrador.</li>
+            </ul></article>
+            <article class="backlog-group backlog-gold"><h3>Modalidades y documentos</h3><ul>
+              <li><b>HU-02</b> Gestión y consulta de documentos académicos.</li><li><b>HU-03</b> Consulta de la descripción de la modalidad.</li><li><b>HU-07</b> Gestión de modalidades de titulación.</li>
+            </ul></article>
+            <article class="backlog-group backlog-gold"><h3>Cronogramas y actividades</h3><ul>
+              <li><b>HU-08</b> Creación de cronogramas de titulación.</li><li><b>HU-09</b> Gestión de fases del cronograma.</li><li><b>HU-10</b> Gestión de actividades del cronograma.</li><li><b>HU-11</b> Visualización de cronogramas creados.</li>
+            </ul></article>
+            <article class="backlog-group"><h3>Línea de tiempo</h3><ul>
+              <li><b>HU-04</b> Visualización de la línea de tiempo.</li><li><b>HU-05</b> Visualización de actividades mediante colores.</li><li><b>HU-12</b> Personalización visual del cronograma.</li>
+            </ul></article>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 04</p><span class="section-mark">CINCO SPRINTS</span></div>
+          <h2>PLANIFICACIÓN DE LOS SPRINTS</h2>
+          <div class="sprint-roadmap">
+            <article class="sprint-card"><span class="sprint-date">07/08/2026 · 7 días</span><h3>Sprint 1</h3><b>Perfiles y login de acceso</b><p>Formulario inicial de consulta, registro de estudiantes, gestión de cursos, inicio de sesión del administrador y protección de rutas administrativas.</p></article>
+            <article class="sprint-card"><span class="sprint-date">14/08/2026 · 14 días</span><h3>Sprint 2</h3><b>Gestión de datos del cronograma para la línea de tiempo</b><p>Creación, visualización, edición y eliminación de cronogramas, fases y actividades.</p></article>
+            <article class="sprint-card"><span class="sprint-date">28/08/2026 · 14 días</span><h3>Sprint 3</h3><b>Diseñar e implementar la visualización de los cronogramas mediante una línea de tiempo</b><p>Visualización cronológica de fases, actividades, fechas y descripciones; diferenciación mediante colores y adaptación a computadoras y móviles.</p></article>
+            <article class="sprint-card"><span class="sprint-date">11/09/2026 · 14 días</span><h3>Sprint 4</h3><b>Registrar y gestionar las modalidades de titulación</b><p>Registro, edición y eliminación de modalidades, y consulta de descripción, objetivos y requisitos.</p></article>
+            <article class="sprint-card"><span class="sprint-date">25/09/2026 · 14 días</span><h3>Sprint 5</h3><b>Desarrollo de los paneles de perfiles de usuario</b><p>Perfiles de estudiantes y administrador, filtros por curso y modalidad, y gestión y consulta de documentos PDF.</p></article>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 05</p><span class="section-mark">MÓDULOS IMPLEMENTADOS</span></div>
+          <h2>IMPLEMENTACIÓN DEL SISTEMA</h2>
+          <div class="implementation-flow">
+            <article><span>01</span><h3>Acceso</h3><p>Consulta inicial del estudiante e inicio de sesión del administrador.</p></article>
+            <article><span>02</span><h3>Cronogramas</h3><p>Gestión de cronogramas, fases y actividades.</p></article>
+            <article><span>03</span><h3>Línea de tiempo</h3><p>Visualización cronológica con fechas, descripciones y colores; adaptable a computadoras y móviles.</p></article>
+            <article><span>04</span><h3>Modalidades</h3><p>Gestión y consulta de modalidades, objetivos y requisitos.</p></article>
+            <article><span>05</span><h3>Perfiles y documentos</h3><p>Perfiles de estudiante y administrador, y gestión de documentos PDF.</p></article>
+          </div>
+          <p class="implementation-note">Representación de módulos basada en las funcionalidades descritas en el capítulo III.</p>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 06</p><span class="section-mark">MODELO DE DATOS</span></div>
+          <h2>EVOLUCIÓN DEL MODELO DE DATOS</h2>
+          <div class="data-evolution">
+            <figure class="data-model-card">
+              <figcaption class="mini-label">MODELO INICIAL</figcaption>
+              <img class="data-model-image" src="/imagenes/bainicial.png" alt="Modelo inicial de la base de datos">
+            </figure>
+            <div class="data-evolution-arrow"><span>→</span><small>EVOLUCIÓN DURANTE LOS SPRINTS</small></div>
+            <figure class="data-model-card data-model-final">
+              <figcaption class="mini-label">MODELO FINAL</figcaption>
+              <img class="data-model-image" src="/imagenes/bdfinal.png" alt="Modelo entidad-relación final de la base de datos">
+            </figure>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 07</p><span class="section-mark">EVALUACIÓN DEL SISTEMA</span></div>
+          <h2>PRUEBAS Y RESULTADOS</h2>
+          <div class="test-results-grid">
+            <article class="result-card"><span class="mini-label">PRUEBAS FUNCIONALES</span><h3>Resultados satisfactorios</h3><p>Realizadas al finalizar cada Sprint para las funcionalidades desarrolladas.</p></article>
+            <article class="result-card result-gold"><span class="mini-label">USABILIDAD Y COMPATIBILIDAD</span><h3>Computadoras y móviles</h3><p>Google Chrome · Brave · Microsoft Edge<br>Android · iOS</p></article>
+            <article class="result-card performance-card"><span class="mini-label">GOOGLE LIGHTHOUSE</span><div class="performance-scores"><div><b>86<span>/100</span></b><small>Pantalla de registro</small></div><div><b>92<span>/100</span></b><small>Línea de tiempo</small></div></div></article>
+            <article class="result-card result-gold"><span class="mini-label">SEGURIDAD</span><h3>Postman</h3><p>Pruebas aprobadas: credenciales incorrectas, acceso sin autenticación y token JWT inválido.</p><div class="zap-summary"><b>OWASP ZAP</b><span>12 alertas · 3 medias · 4 bajas · 5 informativas</span></div></article>
+          </div>
+        </section>
+
+        <section class="development-slide">
+          <div class="section-head"><p class="eyebrow">DESARROLLO · 08</p><span class="section-mark">LANZAMIENTO</span></div>
+          <h2>LANZAMIENTO DEL SISTEMA</h2>
+          <div class="deployment-diagram">
+            <article class="deployment-node deployment-github"><span>REPOSITORIO E INTEGRACIÓN</span><h3>GitHub</h3><p>Código fuente y despliegue integrado.</p></article>
+            <div class="deploy-branches"><i></i><i></i></div>
+            <article class="deployment-node deployment-vercel"><span>FRONTEND</span><h3>Vercel</h3><p>Interfaz desarrollada con React.</p></article>
+            <article class="deployment-node deployment-render"><span>BACKEND</span><h3>Render</h3><p>Servidor desarrollado con Node.js y Express.</p></article>
+            <article class="deployment-node deployment-aiven"><span>BASE DE DATOS</span><h3>Aiven</h3><p>MySQL.</p></article>
+            <article class="deployment-node deployment-cloudinary"><span>DOCUMENTOS</span><h3>Cloudinary</h3><p>Almacenamiento de documentos PDF.</p></article>
+            <article class="deployment-node deployment-workbench"><span>ADMINISTRACIÓN</span><h3>MySQL Workbench</h3><p>Conexión y administración de la base de datos.</p></article>
+          </div>
+          <a class="deployment-url" href="https://titulacion-eosin.vercel.app/" target="_blank" rel="noreferrer">https://titulacion-eosin.vercel.app/</a>
+        </section>
+        <section class="final-section final-conclusions">
+          <div class="section-head"><p class="eyebrow">CIERRE · 01</p><span class="section-mark">CONCLUSIONES</span></div>
+          <h2>CONCLUSIONES</h2>
+          <div class="final-conclusions-grid">
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se identificaron las necesidades de los estudiantes y los requerimientos administrativos mediante entrevistas y observación directa.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se organizaron los requerimientos mediante historias de usuario y Product Backlog, estableciendo prioridades para los Sprints.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se diseñó e implementó una base de datos con las tablas y relaciones necesarias.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se desarrollaron las funcionalidades de los cinco Sprints: modalidades, cronogramas, fases, actividades, perfiles y documentos académicos.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se implementó una línea de tiempo interactiva para visualizar las fases, actividades y fechas del proceso de titulación.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se desarrollaron paneles diferenciados para estudiantes y administradores.</p></article>
+            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se realizaron pruebas funcionales, de compatibilidad, usabilidad, rendimiento y seguridad.</p></article>
+          </div>
+          <div class="general-conclusion"><span>CONCLUSIÓN GENERAL</span><p>El sistema permitió centralizar y facilitar el acceso a la información sobre modalidades y trámites de titulación de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”.</p></div>
+        </section>
+
+        <section class="final-section final-recommendations">
+          <div class="section-head"><p class="eyebrow">CIERRE · 02</p><span class="section-mark">RECOMENDACIONES</span></div>
+          <h2>RECOMENDACIONES</h2>
+          <div class="recommendations-grid">
+            <article class="recommendation-card"><span>01</span><p>Mantener actualizados los contenidos, modalidades, cronogramas y documentos académicos.</p></article>
+            <article class="recommendation-card"><span>02</span><p>Realizar copias de seguridad periódicas de la base de datos MySQL.</p></article>
+            <article class="recommendation-card"><span>03</span><p>Utilizar navegadores web actualizados para garantizar la compatibilidad.</p></article>
+            <article class="recommendation-card"><span>04</span><p>Instalar el sistema como PWA en computadoras y dispositivos móviles.</p></article>
+            <article class="recommendation-card"><span>05</span><p>Mantener actualizadas las tecnologías y dependencias de React, Node.js y Express.</p></article>
+            <article class="recommendation-card"><span>06</span><p>Proteger las credenciales administrativas mediante contraseñas seguras y cambios periódicos.</p></article>
+            <article class="recommendation-card"><span>07</span><p>Migrar los servicios de alojamiento gratuitos hacia planes de pago para mejorar los recursos, disponibilidad y estabilidad del sistema.</p></article>
+            <article class="recommendation-card"><span>08</span><p>Considerar futuras mejoras con gráficos estadísticos que permitan visualizar avances, etapas y estados de los trabajos individuales de titulación.</p></article>
+          </div>
         </section>
       </div>
     </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
