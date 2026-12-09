@@ -8,7 +8,7 @@
     <title>Defensa de titulación | Douglas Gutierrez Cuñaca</title>
   </head>
   <body>
-    <svg id="circuit-background" aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <svg id="circuit-background" aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none">
       <defs>
         <filter id="circuit-glow" x="-80%" y="-80%" width="260%" height="260%">
           <feGaussianBlur stdDeviation="4" result="blur" />
@@ -60,6 +60,11 @@
           <div class="cover-grid"></div>
           <div class="cover-logos" aria-label="Logotipos institucionales">
             <img class="cover-logo-unsxx" src="/imagenes/unsxx2.png" alt="Universidad Nacional Siglo XX">
+            <div class="cover-institution">
+              <strong>UNIVERSIDAD NACIONAL “SIGLO XX”</strong>
+              <strong>ÁREA TECNOLOGÍA</strong>
+              <strong>CARRERA INGENIERÍA INFORMÁTICA</strong>
+            </div>
             <img class="cover-logo-infor" src="/imagenes/infor.png" alt="Carrera de Ingeniería Informática">
           </div>
           <div class="cover-copy">
@@ -67,83 +72,81 @@
             <div class="cover-rule"></div>
             <div class="people">
               <p><span>POSTULANTE</span>Univ. Douglas Gutierrez Cuñaca</p>
-              <p><span>TUTOR</span>Santos Irineo Juchasara Colque Ph.D.</p>
+              <p><span>TUTOR</span>Santos Ireneo Juchasara Colque Ph.D.</p>
+              <p><span>DOCENTE</span>M.Sc. Ing. Jhonny Sandro Soria Zamuriano</p>
             </div>
-            <p class="location">LLALLAGUA — BOLIVIA <b>·</b> 2026</p>
           </div>
           <figure class="cover-art">
             <img src="/imagenes/imagendelinea.png" alt="Línea de tiempo del proceso de titulación">
           </figure>
-          <div class="cover-index">PROYECTO DE TITULACIÓN <span>01 / 13</span></div>
+          <div class="cover-index"><span>01 / 13</span></div>
         </section>
 
         <section>
           <h2>INTRODUCCIÓN</h2>
-          <p class="lead">Las tecnologías web permiten centralizar y facilitar el acceso a la información académica.</p>
           <div class="context-flow">
-            <article class="flow-card muted-card"><span class="card-kicker">SITUACIÓN ACTUAL</span><h3>Fuentes dispersas</h3><p>Documentos y medios de comunicación distintos.</p><div class="source-lines"><i></i><i></i><i></i></div></article>
-            <div class="flow-arrow"><span>→</span><small>ORGANIZAR</small></div>
-            <article class="flow-card focus-card"><span class="card-kicker">PROPUESTA</span><h3>Consulta centralizada</h3><p>Contenidos organizados para orientar el proceso de titulación.</p><div class="mini-network"><i></i><i></i><i></i><b></b></div></article>
-            <div class="flow-arrow"><span>→</span><small>FACILITAR</small></div>
-            <article class="flow-card muted-card"><span class="card-kicker">PROPÓSITO</span><h3>Acceso claro</h3><p>Información accesible para estudiantes durante su proceso.</p><div class="access-lines"><i></i><i></i><i></i></div></article>
+            <article class="flow-card intro-card">
+              <h3>CONTEXTO TECNOLÓGICO</h3>
+              <p>Las tecnologías web facilitan la organización, centralización y consulta de información en los entornos académicos.</p>
+              <img class="intro-image" src="/imagenes/diapositiva1_tecnologias.png" alt="Sistema de información web accesible en computadoras y dispositivos móviles">
+            </article>
+            <article class="flow-card intro-card">
+              <h3>CONTEXTO INSTITUCIONAL</h3>
+              <p>En la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”, existen diferentes modalidades de titulación que permiten a los estudiantes optar al título profesional al concluir su formación académica.</p>
+              <img class="intro-image" src="/imagenes/informatica_frontis.jpg" alt="Frontis de la Carrera de Ingeniería Informática">
+            </article>
+            <article class="flow-card intro-card">
+              <h3>PROBLEMÁTICA</h3>
+              <p>Presenta dificultades en la organización, disponibilidad y consulta de la información relacionada con el proceso de titulación, lo que limita el acceso oportuno de los estudiantes a la información necesaria durante esta etapa de su formación académica.</p>
+              <img class="intro-image" src="/imagenes/problematica.png" alt="Ilustración de la problemática del acceso a la información del proceso de titulación">
+            </article>
           </div>
-          <p class="source-note">Punto de partida descrito en el documento de titulación</p>
+        </section>
+
+        <section>
+          <h2>IDENTIFICACIÓN DE PROBLEMAS</h2>
+          <div class="problem-grid">
+            <article class="problem-card"><div class="problem-copy"><h3>Información dispersa</h3><p>Requisitos, procedimientos y documentos están en diferentes fuentes.</p></div><img class="problem-image" src="/imagenes/diapositiva_3_Informaci%C3%B3n_dispersa.png" alt="Información dispersa en reglamentos, cronogramas, documentos, requisitos y procedimientos"></article>
+            <article class="problem-card problem-text-only"><div class="problem-copy"><h3>Dificultad en la elección de modalidad</h3><p>Desconocimiento de las características, objetivos y condiciones de cada modalidad.</p></div><img class="problem-image" src="/imagenes/elejir.png" alt="Persona que debe elegir entre distintas modalidades"></article>
+            <article class="problem-card"><div class="problem-copy"><h3>Falta de representación gráfica</h3><p>Cronogramas presentados únicamente en texto, sin representación gráfica de etapas, actividades y fechas, dificultando su comprensión rápida y ordenada.</p></div><img class="problem-image" src="/imagenes/diapositiva3cronogramatexto.png" alt="Cronograma presentado únicamente en texto"></article>
+          </div>
         </section>
 
         <section>
           <h2>PLANTEAMIENTO DEL PROBLEMA</h2>
-          <div class="problem-grid">
-            <article class="problem-card"><div class="card-symbol symbol-blue">01</div><h3>Información dispersa</h3><p>Requisitos, procedimientos y documentos están en diferentes fuentes.</p><div class="scatter"><i></i><i></i><i></i><i></i><i></i></div></article>
-            <article class="problem-card"><div class="card-symbol symbol-gold">02</div><h3>Cronogramas desorganizados</h3><p>Las etapas, actividades y fechas no están centralizadas.</p><div class="timeline-mini"><i></i><i></i><i></i><i></i></div></article>
-            <article class="problem-card problem-card-accent"><div class="card-symbol symbol-blue">03</div><h3>Necesidad de centralizar</h3><p>Se requiere organizar y presentar claramente la información.</p><div class="central-mini"><i></i><b></b><i></i><i></i></div></article>
+          <div class="problem-question-layout">
+            <div class="question-band objective-question"><p>¿Cómo centralizar y presentar de forma clara, actualizada y accesible la información oficial sobre las modalidades y trámites de titulación, facilitando la consulta y orientación de los estudiantes de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”?</p></div>
+            <img class="problem-statement-image" src="/imagenes/planteamiento_del_problema.png" alt="Persona reflexionando ante un signo de interrogación">
           </div>
-          <div class="question-band"><span>PREGUNTA DE INVESTIGACIÓN</span><p>¿Cómo centralizar y presentar de forma clara, actualizada y accesible la información oficial sobre las modalidades y trámites de titulación, facilitando la consulta y orientación de los estudiantes de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”?</p></div>
-        </section>
-
-        <section>
           <h2>OBJETIVO GENERAL</h2>
           <div class="objective-layout">
-            <div class="objective-index">OG<span>01</span></div>
             <p class="objective-verbatim">Desarrollar e implantar un sistema de información web que centralice y presente de forma clara, actualizada y accesible la información oficial sobre modalidades y trámites de titulación de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”, facilitando la consulta y orientación de los estudiantes, y verificando su funcionalidad y usabilidad.</p>
+            <img class="objective-image" src="/imagenes/objetivo.png" alt="Representación visual del objetivo y su meta">
           </div>
         </section>
 
         <section>
-          <h2>De comprender la necesidad a <em>verificar la solución</em></h2>
+          <h2>Objetivos específicos</h2>
           <div class="roadmap">
-            <div class="road-step"><span>01</span><div><p>Diagnosticar las necesidades de información de los estudiantes y responsables del proceso de titulación, identificando las fuentes institucionales, las dificultades de acceso a la información y los criterios para su actualización.</p></div></div>
-            <div class="road-step"><span>02</span><div><p>Especificar los requisitos funcionales y no funcionales del sistema, considerando las necesidades de los usuarios, las reglas de funcionamiento y los criterios de aceptación.</p></div></div>
-            <div class="road-step"><span>03</span><div><p>Diseñar la arquitectura del sistema, el modelo de datos, las interfaces de usuario y los mecanismos de navegación y seguridad, de acuerdo con los requisitos establecidos.</p></div></div>
-            <div class="road-step"><span>04</span><div><p>Desarrollar los módulos del sistema de información web para la consulta de modalidades, objetivos, requisitos, documentos, cronogramas, fases, actividades y líneas de tiempo, así como las funciones administrativas para gestionar y actualizar estos contenidos.</p></div></div>
-            <div class="road-step"><span>05</span><div><p>Verificar el funcionamiento del sistema mediante pruebas de funcionalidad, compatibilidad, rendimiento, seguridad y usabilidad, con el propósito de comprobar el cumplimiento de los requisitos establecidos.</p></div></div>
-            <div class="road-step"><span>06</span><div><p>Implementar el sistema de información web con información institucional autorizada, facilitando su utilización por parte de los estudiantes y la actualización de contenidos por parte del administrador.</p></div></div>
-          </div>
-          <p class="source-note">Objetivos específicos · transcripción literal del documento fuente</p>
-        </section>
-
-
-        <section class="scope-slide">
-          <h2>Alcances del sistema <em>01 / 02</em></h2>
-          <div class="scope-list">
-            <article><span>01</span><p>Consultar los trámites y etapas del proceso de titulación, desde la presentación del tema hasta la defensa final, contemplando requisitos, documentación exigida, procedimientos y actividades establecidas en cada etapa.</p></article>
-            <article><span>02</span><p>Acceder a la información sobre las etapas, así como los plazos establecidos para cada una de ellas según el cronograma académico.</p></article>
-            <article><span>03</span><p>Incorporar un componente visual basado en colores para representar las etapas, los plazos y las actividades del proceso de titulación con fines informativos y orientativos</p></article>
-            <article><span>04</span><p>Utilizar técnicas visuales para representar el proceso de titulación.</p></article>
-            <article><span>05</span><p>Contemplar como usuarios principales los estudiantes de 5o año y postulantes a titulación de la Carrera de Ingeniería Informática, quienes podrán consultar información y orientarse sobre las etapas, los requisitos y los plazos de su modalidad de titulación”.</p></article>
-            <article><span>06</span><p>Consultar información actualizada sobre las modalidades de titulación.</p></article>
-            <article><span>07</span><p>Visualizar reglamentos, requisitos, procedimientos y documentación necesaria para el proceso de titulación.</p></article>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">01</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span></div><div><p><strong>Diagnosticar</strong> las necesidades de información de estudiantes y responsables del proceso de titulación.</p></div></div>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">02</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8M13 12h8M13 18h8"/></svg></span></div><div><p><strong>Especificar</strong> los requisitos funcionales y no funcionales del sistema.</p></div></div>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">03</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="pen-tool" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span></div><div><p><strong>Diseñar</strong> la arquitectura, base de datos e interfaces del sistema.</p></div></div>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">04</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="code-2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span></div><div><p><strong>Desarrollar</strong> los módulos de modalidades, requisitos, documentos, cronogramas, fases, actividades y líneas de tiempo.</p></div></div>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">05</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="shield-check" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span></div><div><p><strong>Verificar</strong> el funcionamiento del sistema mediante pruebas de funcionalidad, compatibilidad, rendimiento, seguridad y usabilidad.</p></div></div>
+            <div class="road-step"><div class="road-step-marker"><span class="road-step-number">06</span><span class="objective-icon" aria-hidden="true"><svg data-lucide="rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2a2.12 2.12 0 0 0-3-3Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.45-.97 3-1 3-1"/><path d="M12 15v5s3.03-.55 4-2c.97-1.45 1-3 1-3"/></svg></span></div><div><p><strong>Implementar</strong> el sistema con información institucional autorizada para su consulta y administración</p></div></div>
           </div>
         </section>
+
 
         <section class="scope-slide scope-slide-final">
-          <h2>Alcances del sistema <em>02 / 02</em></h2>
+          <h2>Alcances del sistema</h2>
           <div class="scope-list">
-            <article><span>08</span><p>Acceder y consultar los cronogramas establecidos por la coordinación académica, incluyendo los relacionados con las diferentes etapas y procedimientos del proceso de titulación.</p></article>
-            <article><span>09</span><p>Contemplar el acceso diferenciado mediante roles de usuario: estudiante (postulante) y administrador del sistema.</p></article>
-            <article><span>10</span><p>Permitir que los estudiantes ingresen su nombre, curso y modalidad de titulación para acceder directamente al sistema y visualizar la información correspondiente a la modalidad seleccionada, sin necesidad de registrarse ni utilizar credenciales de acceso.</p></article>
-            <article><span>11</span><p>Mostrar información según la modalidad de titulación seleccionada por el estudiante.</p></article>
-            <article><span>12</span><p>Administrar y actualizar contenidos informativos y cronogramas por parte del administrador del sistema.</p></article>
-            <article><span>13</span><p>Ofrecer una interfaz web adaptable a computadoras y dispositivos móviles, con posibilidad de instalación como aplicación web progresiva (PWA) en navegadores compatibles, manteniendo una única base de datos y lógica de funcionamiento.</p></article>
+            <article><span>01</span><p><strong>Consulta de modalidades:</strong> Acceso a información actualizada sobre las modalidades de titulación, sus requisitos, reglamentos y documentación necesaria.</p></article>
+            <article><span>02</span><p><strong>Información del proceso:</strong> Consulta de los trámites, procedimientos, etapas y actividades desde la presentación del tema hasta la defensa final.</p></article>
+            <article><span>03</span><p><strong>Visualización de cronogramas:</strong> Consulta de las etapas y plazos establecidos por la coordinación académica.</p></article>
+            <article><span>04</span><p><strong>Representación visual:</strong> Uso de colores y recursos gráficos para representar las etapas, actividades y plazos con fines informativos y orientativos.</p></article>
+            <article><span>05</span><p><strong>Gestión de usuarios y contenidos:</strong> Acceso diferenciado para estudiantes y administradores. Los estudiantes ingresan su nombre, curso y modalidad, mientras que el administrador puede gestionar y actualizar la información y los cronogramas.</p></article>
+            <article><span>06</span><p><strong>Adaptabilidad e instalación:</strong> Interfaz web adaptable a computadoras y dispositivos móviles, con posibilidad de instalación como aplicación web progresiva (PWA) en navegadores compatibles.</p></article>
           </div>
         </section>
         <section>
@@ -151,7 +154,7 @@
           <div class="justification-grid">
             <article class="reason-card reason-blue justification-card">
               <h3>1. Justificación técnica</h3>
-              <ul><li>Centralización y organización de la información.</li><li>Aplicación web adaptable y progresiva (PWA).</li><li>Uso de React, Node.js, Express, MariaDB y JWT.</li></ul>
+              <ul><li>Centralización y organización de la información.</li><li>Aplicación web adaptable y progresiva (PWA).</li><li>Uso de React, Node.js, Express, MySQL y JWT.</li></ul>
             </article>
             <article class="reason-card reason-gold justification-card">
               <h3>2. Justificación social</h3>
@@ -168,7 +171,7 @@
           </div>
         </section>
         <section class="institution-opener" aria-label="Marco institucional">
-          <h2>Marco institucional</h2>
+          <h2>CAPÍTULO I<br>MARCO INSTITUCIONAL</h2>
         </section>
 
         <section class="institution-detail">
@@ -210,7 +213,7 @@
           </div>
         </section>
                 <section class="institution-opener concept-divider" aria-label="Marco conceptual">
-          <h2>Marco conceptual</h2>
+          <h2>CAPÍTULO II<br>MARCO CONCEPTUAL</h2>
         </section>
 <section class="concept-slide">
           <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 1 / 4</p><span class="section-mark">FUNDAMENTOS</span></div>
@@ -227,36 +230,45 @@
         <section class="concept-slide">
           <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 2 / 4</p><span class="section-mark">METODOLOGÍA</span></div>
           <h2>METODOLOGÍA SCRUM</h2>
-          <div class="scrum-layout">
-            <article class="scrum-info-card">
-              <div class="scrum-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M37 18a14 14 0 0 0-24-5L9 17m2-8v8h8M11 30a14 14 0 0 0 24 5l4-4m-2 8v-8h-8"/><path d="M18 24h12M24 18v12"/></svg></div>
-              <p>Desarrollo iterativo e incremental.</p>
-              <p><b>Roles:</b> Product Owner, Scrum Master y Developers.</p>
-            </article>
-            <article class="scrum-process-card">
-              <p class="process-heading">Proceso de trabajo:</p>
-              <div class="scrum-flow" aria-label="Planificación, Sprint, Revisión, Entrega">
-                <div><span>01</span><b>Planificación</b></div><i aria-hidden="true">→</i>
-                <div><span>02</span><b>Sprint</b></div><i aria-hidden="true">→</i>
-                <div><span>03</span><b>Revisión</b></div><i aria-hidden="true">→</i>
-                <div><span>04</span><b>Entrega</b></div>
-              </div>
-            </article>
-          </div>
+          <img class="scrum-process-image" src="/imagenes/srcum.png" alt="Diagrama del proceso Scrum: roles, Sprint, planificación, backlog, revisión y entrega">
         </section>
 
         <section class="concept-slide">
           <div class="section-head"><p class="eyebrow">MARCO CONCEPTUAL · 3 / 4</p><span class="section-mark">TECNOLOGÍAS</span></div>
           <h2>TECNOLOGÍAS UTILIZADAS</h2>
-          <div class="technology-categories">
-            <article class="technology-category frontend-category"><h3>Frontend</h3><p>HTML, CSS, JavaScript, React, React Router, Vite y D3.js. Lucide React ,PDF.js</p></article>
-            <article class="technology-category backend-category"><h3>Backend</h3><p>Node.js, Express, JWT y Bcryptjs, ExcelJS,</p></article>
-            <article class="technology-category complementary-category"><h3>Complementarias</h3><p>MySQL, ,  y PWA.</p></article>
-          </div>
-          <div class="architecture-diagram">
-            <div class="architecture-node"><span>01</span><b>Frontend</b></div><i aria-hidden="true">→</i>
-            <div class="architecture-node"><span>02</span><b>Backend</b></div><i aria-hidden="true">→</i>
-            <div class="architecture-node"><span>03</span><b>Base de datos</b></div>
+          <div class="technology-architecture">
+            <article class="technology-layer frontend-layer">
+              <h3>Frontend</h3>
+              <div class="technology-logo-grid">
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/html5" alt=""><span>HTML</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/css3" alt=""><span>CSS</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/javascript" alt=""><span>JavaScript</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/react" alt=""><span>React</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/reactrouter" alt=""><span>React Router</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/vite" alt=""><span>Vite</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/d3" alt=""><span>D3.js</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/lucide" alt=""><span>Lucide React</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/pdfdotjs" alt=""><span>PDF.js</span></div>
+              </div>
+            </article>
+            <span class="technology-connector" aria-hidden="true">→</span>
+            <article class="technology-layer backend-layer">
+              <h3>Backend</h3>
+              <div class="technology-logo-grid">
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/nodedotjs" alt=""><span>Node.js</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/express/FFFFFF" alt=""><span>Express</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/jsonwebtokens" alt=""><span>JWT</span></div>
+                <div class="technology-logo"><span class="technology-glyph" aria-hidden="true">#</span><span>Bcryptjs</span></div>
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/microsoftexcel" alt=""><span>ExcelJS</span></div>
+              </div>
+            </article>
+            <span class="technology-connector" aria-hidden="true">→</span>
+            <article class="technology-layer database-layer">
+              <h3>Base de datos</h3>
+              <div class="technology-logo-grid">
+                <div class="technology-logo"><img src="https://cdn.simpleicons.org/mysql" alt=""><span>MySQL</span></div>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -272,7 +284,7 @@
         </section>
         
         <section class="development-opener" aria-label="Desarrollo de la propuesta">
-          <h2>DESARROLLO DE LA PROPUESTA</h2>
+          <h2>CAPÍTULO III<br>DESARROLLO DE LA PROPUESTA</h2>
         </section>
 
         <section class="development-slide">
@@ -322,28 +334,14 @@
         </section>
 
         <section class="development-slide">
-          <div class="section-head"><p class="eyebrow">DESARROLLO · 04</p><span class="section-mark">CINCO SPRINTS</span></div>
-          <h2>PLANIFICACIÓN DE LOS SPRINTS</h2>
+          <h2>IMPLEMENTACIÓN (SPRINT)</h2>
           <div class="sprint-roadmap">
-            <article class="sprint-card"><span class="sprint-date">07/08/2026 · 7 días</span><h3>Sprint 1</h3><b>Perfiles y login de acceso</b><p>Formulario inicial de consulta, registro de estudiantes, gestión de cursos, inicio de sesión del administrador y protección de rutas administrativas.</p></article>
-            <article class="sprint-card"><span class="sprint-date">14/08/2026 · 14 días</span><h3>Sprint 2</h3><b>Gestión de datos del cronograma para la línea de tiempo</b><p>Creación, visualización, edición y eliminación de cronogramas, fases y actividades.</p></article>
-            <article class="sprint-card"><span class="sprint-date">28/08/2026 · 14 días</span><h3>Sprint 3</h3><b>Diseñar e implementar la visualización de los cronogramas mediante una línea de tiempo</b><p>Visualización cronológica de fases, actividades, fechas y descripciones; diferenciación mediante colores y adaptación a computadoras y móviles.</p></article>
-            <article class="sprint-card"><span class="sprint-date">11/09/2026 · 14 días</span><h3>Sprint 4</h3><b>Registrar y gestionar las modalidades de titulación</b><p>Registro, edición y eliminación de modalidades, y consulta de descripción, objetivos y requisitos.</p></article>
-            <article class="sprint-card"><span class="sprint-date">25/09/2026 · 14 días</span><h3>Sprint 5</h3><b>Desarrollo de los paneles de perfiles de usuario</b><p>Perfiles de estudiantes y administrador, filtros por curso y modalidad, y gestión y consulta de documentos PDF.</p></article>
+            <article class="sprint-card"><span class="sprint-date">07/08/2026 · 7 días</span><h3>Sprint 1</h3><b>Perfiles y login de acceso</b><p>Formulario inicial de consulta, registro de estudiantes, gestión de cursos, inicio de sesión del administrador y protección de rutas administrativas.</p><div class="sprint-tables"><strong>Tablas de la base de datos</strong><ul><li>Administradores</li><li>Estudiantes</li><li>Cursos</li><li>modalidades</li></ul></div></article>
+            <article class="sprint-card"><span class="sprint-date">14/08/2026 · 14 días</span><h3>Sprint 2</h3><b>Gestión de datos del cronograma para la línea de tiempo</b><p>Creación, visualización, edición y eliminación de cronogramas, fases y actividades.</p><div class="sprint-tables"><strong>Tablas de la base de datos</strong><ul><li>cronogramas</li><li>cronogramas_modalidades</li><li>fases</li><li>actividades</li></ul></div></article>
+            <article class="sprint-card"><span class="sprint-date">28/08/2026 · 14 días</span><h3>Sprint 3</h3><b>Diseñar e implementar la visualización de los cronogramas mediante una línea de tiempo</b><p>Visualización cronológica de fases, actividades, fechas y descripciones; diferenciación mediante colores y adaptación a computadoras y móviles.</p><div class="sprint-tables"><strong>Tablas de la base de datos</strong><ul><li>configuracion_linea_tiempo</li><li>fases</li><li>actividades</li><li>Cronogramas</li></ul></div></article>
+            <article class="sprint-card"><span class="sprint-date">11/09/2026 · 14 días</span><h3>Sprint 4</h3><b>Registrar y gestionar las modalidades de titulación</b><p>Registro, edición y eliminación de modalidades, y consulta de descripción, objetivos y requisitos.</p><div class="sprint-tables"><strong>Tablas de la base de datos</strong><ul><li>Modalidades</li><li>objetivos_modalidad</li><li>requisitos_modalidad</li><li>Documentos</li><li>documentos_modalidad</li></ul></div></article>
+            <article class="sprint-card"><span class="sprint-date">25/09/2026 · 14 días</span><h3>Sprint 5</h3><b>Desarrollo de los paneles de perfiles de usuario</b><p>Perfiles de estudiantes y administrador, filtros por curso y modalidad, y gestión y consulta de documentos PDF.</p><div class="sprint-tables"><strong>Tablas de la base de datos</strong><ul><li>estudiantes</li><li>Cursos</li><li>Modalidades</li><li>Administradores</li></ul></div></article>
           </div>
-        </section>
-
-        <section class="development-slide">
-          <div class="section-head"><p class="eyebrow">DESARROLLO · 05</p><span class="section-mark">MÓDULOS IMPLEMENTADOS</span></div>
-          <h2>IMPLEMENTACIÓN DEL SISTEMA</h2>
-          <div class="implementation-flow">
-            <article><span>01</span><h3>Acceso</h3><p>Consulta inicial del estudiante e inicio de sesión del administrador.</p></article>
-            <article><span>02</span><h3>Cronogramas</h3><p>Gestión de cronogramas, fases y actividades.</p></article>
-            <article><span>03</span><h3>Línea de tiempo</h3><p>Visualización cronológica con fechas, descripciones y colores; adaptable a computadoras y móviles.</p></article>
-            <article><span>04</span><h3>Modalidades</h3><p>Gestión y consulta de modalidades, objetivos y requisitos.</p></article>
-            <article><span>05</span><h3>Perfiles y documentos</h3><p>Perfiles de estudiante y administrador, y gestión de documentos PDF.</p></article>
-          </div>
-          <p class="implementation-note">Representación de módulos basada en las funcionalidades descritas en el capítulo III.</p>
         </section>
 
         <section class="development-slide">
@@ -377,13 +375,13 @@
           <div class="section-head"><p class="eyebrow">DESARROLLO · 08</p><span class="section-mark">LANZAMIENTO</span></div>
           <h2>LANZAMIENTO DEL SISTEMA</h2>
           <div class="deployment-diagram">
-            <article class="deployment-node deployment-github"><span>REPOSITORIO E INTEGRACIÓN</span><h3>GitHub</h3><p>Código fuente y despliegue integrado.</p></article>
+            <article class="deployment-node deployment-github"><span>REPOSITORIO E INTEGRACIÓN</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/github" alt=""><h3>GitHub</h3></div><p>Código fuente y despliegue integrado.</p></article>
             <div class="deploy-branches"><i></i><i></i></div>
-            <article class="deployment-node deployment-vercel"><span>FRONTEND</span><h3>Vercel</h3><p>Interfaz desarrollada con React.</p></article>
-            <article class="deployment-node deployment-render"><span>BACKEND</span><h3>Render</h3><p>Servidor desarrollado con Node.js y Express.</p></article>
-            <article class="deployment-node deployment-aiven"><span>BASE DE DATOS</span><h3>Aiven</h3><p>MySQL.</p></article>
-            <article class="deployment-node deployment-cloudinary"><span>DOCUMENTOS</span><h3>Cloudinary</h3><p>Almacenamiento de documentos PDF.</p></article>
-            <article class="deployment-node deployment-workbench"><span>ADMINISTRACIÓN</span><h3>MySQL Workbench</h3><p>Conexión y administración de la base de datos.</p></article>
+            <article class="deployment-node deployment-vercel"><span>FRONTEND</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/vercel" alt=""><h3>Vercel</h3></div><p>Interfaz desarrollada con React.</p></article>
+            <article class="deployment-node deployment-render"><span>BACKEND</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/render" alt=""><h3>Render</h3></div><p>Servidor desarrollado con Node.js y Express.</p></article>
+            <article class="deployment-node deployment-aiven"><span>BASE DE DATOS</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/aiven" alt=""><h3>Aiven</h3></div><p>MySQL.</p></article>
+            <article class="deployment-node deployment-cloudinary"><span>DOCUMENTOS</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/cloudinary" alt=""><h3>Cloudinary</h3></div><p>Almacenamiento de documentos PDF.</p></article>
+            <article class="deployment-node deployment-workbench"><span>ADMINISTRACIÓN</span><div class="deployment-brand"><img class="deployment-logo" src="https://cdn.simpleicons.org/mysql" alt=""><h3>MySQL Workbench</h3></div><p>Conexión y administración de la base de datos.</p></article>
           </div>
           <a class="deployment-url" href="https://titulacion-eosin.vercel.app/" target="_blank" rel="noreferrer">https://titulacion-eosin.vercel.app/</a>
         </section>
@@ -391,15 +389,13 @@
           <div class="section-head"><p class="eyebrow">CIERRE · 01</p><span class="section-mark">CONCLUSIONES</span></div>
           <h2>CONCLUSIONES</h2>
           <div class="final-conclusions-grid">
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se identificaron las necesidades de los estudiantes y los requerimientos administrativos mediante entrevistas y observación directa.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se organizaron los requerimientos mediante historias de usuario y Product Backlog, estableciendo prioridades para los Sprints.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se diseñó e implementó una base de datos con las tablas y relaciones necesarias.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se desarrollaron las funcionalidades de los cinco Sprints: modalidades, cronogramas, fases, actividades, perfiles y documentos académicos.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se implementó una línea de tiempo interactiva para visualizar las fases, actividades y fechas del proceso de titulación.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se desarrollaron paneles diferenciados para estudiantes y administradores.</p></article>
-            <article class="final-point"><span class="final-point-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m15 24 6 6 12-13"/></svg></span><p>Se realizaron pruebas funcionales, de compatibilidad, usabilidad, rendimiento y seguridad.</p></article>
+            <article class="final-point"><span class="final-point-number">01</span><p><strong>Diagnóstico:</strong> Se identificaron las necesidades de información y las dificultades de acceso al proceso de titulación.</p></article>
+            <article class="final-point"><span class="final-point-number">02</span><p><strong>Requisitos:</strong> Se definieron los requisitos funcionales y no funcionales del sistema.</p></article>
+            <article class="final-point"><span class="final-point-number">03</span><p><strong>Diseño:</strong> Se establecieron la arquitectura, la base de datos y las interfaces del sistema.</p></article>
+            <article class="final-point"><span class="final-point-number">04</span><p><strong>Desarrollo:</strong> Se implementaron los módulos de modalidades, requisitos, documentos, cronogramas y líneas de tiempo.</p></article>
+            <article class="final-point"><span class="final-point-number">05</span><p><strong>Verificación:</strong> Las pruebas permitieron evaluar la funcionalidad, compatibilidad, rendimiento, seguridad y usabilidad del sistema.</p></article>
+            <article class="final-point"><span class="final-point-number">06</span><p><strong>Implementación:</strong> Se puso en funcionamiento el sistema con información institucional, facilitando su consulta y actualización.</p></article>
           </div>
-          <div class="general-conclusion"><span>CONCLUSIÓN GENERAL</span><p>El sistema permitió centralizar y facilitar el acceso a la información sobre modalidades y trámites de titulación de la Carrera de Ingeniería Informática de la Universidad Nacional “Siglo XX”.</p></div>
         </section>
 
         <section class="final-section final-recommendations">
@@ -415,6 +411,10 @@
             <article class="recommendation-card"><span>07</span><p>Migrar los servicios de alojamiento gratuitos hacia planes de pago para mejorar los recursos, disponibilidad y estabilidad del sistema.</p></article>
             <article class="recommendation-card"><span>08</span><p>Considerar futuras mejoras con gráficos estadísticos que permitan visualizar avances, etapas y estados de los trabajos individuales de titulación.</p></article>
           </div>
+        </section>
+
+        <section class="thank-you-slide" aria-label="Cierre de la presentación">
+          <h2>GRACIAS POR SU ATENCIÓN</h2>
         </section>
       </div>
     </div>
